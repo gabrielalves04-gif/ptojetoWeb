@@ -1,0 +1,40 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.menu_principal {
+    background-color: rgb(192, 255, 109);
+    align-items: center;
+}
+
+.cabecalho {
+    background-color: blueviolet;
+    color: rgb(255, 255, 255);
+}
+
+.imgLogo {
+    width: 10%;
+    height: 5%;
+}
+
+.menu_principal,
+a {
+    color: white;
+    text-decoration: none;
+}
+
+.menu_principal,
+ul,
+li {
+    display: inline;
+}
+
+a:hover {
+    background-color: rgb(161, 161, 161);
+    color: rgb(255, 175, 175);
+    border-radius: 5px;
+    padding: 10px;
+} 
